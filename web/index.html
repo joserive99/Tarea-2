@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Lista de Empleados</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f4f4f4;
+                margin: 0; 
+                display: flex;
+                flex-direction: column; 
+                justify-content: center; 
+                align-items: center;    
+                height: 100vh;          
+            }
+            input, select, button {
+                padding: 10px;
+                margin: 10px 0;
+                width: 300px;        
+                display: block;      
+            }
+            button {
+                background-color: #007bff;
+                color: white;
+                border: none;        
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <a href="EmployeeServlet"> Lista de Empleados</a>
+        
+          <form action="EmployeeServlet" method="POST">
+            Nombre: <input name="Nombre" type="text"> <br>
+            Departamento: <input name="Departamento" type="text"> <br> 
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+</html>
